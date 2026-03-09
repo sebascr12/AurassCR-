@@ -1,0 +1,335 @@
+[
+  {
+    "id": "1",
+    "name": "9 AM MUJER 100ML EDP",
+    "brand": "Afnan",
+    "category": "Árabe",
+    "notes": "Mandarina, bergamota, toronja, grosellas negras, frambuesa, almizcle",
+    "price": 22000,
+    "image": "https://images.unsplash.com/photo-1594035910387-fea47794261f?q=80&w=1887&auto=format&fit=crop"
+  },
+  {
+    "id": "2",
+    "name": "9 AM DIVE UNISEX 100ML EDP",
+    "brand": "Afnan",
+    "category": "Árabe",
+    "notes": "Menta, limón, manzana, incienso, pachulí y sándalo",
+    "price": 22000,
+    "image": "https://images.unsplash.com/photo-1628144883401-2e6f4a8618e4?q=80&w=1964&auto=format&fit=crop"
+  },
+  {
+    "id": "3",
+    "name": "9 PM HOMBRE 100ML EDP",
+    "brand": "Afnan",
+    "category": "Árabe",
+    "notes": "Manzana, canela, flor de azahar, lirio de los valles, vainilla, ámbar",
+    "price": 21000,
+    "image": "https://images.unsplash.com/photo-1629198688000-71f23e745b6e?q=80&w=1780&auto=format&fit=crop"
+  },
+  {
+    "id": "4",
+    "name": "SUPREMACY NOT ONLY INTENSE HOMBRE 100ML",
+    "brand": "Afnan",
+    "category": "Árabe",
+    "notes": "Grosella negra, manzana, lavanda, pachulí, musgo de roble",
+    "price": 34500,
+    "image": "https://images.unsplash.com/photo-1588405748880-12d1d2a59f75?q=80&w=1887&auto=format&fit=crop"
+  },
+  {
+    "id": "5",
+    "name": "SUPREMACY SILVER HOMBRE 100ML EDP",
+    "brand": "Afnan",
+    "category": "Árabe",
+    "notes": "Piña, bergamota, abedul, jazmín, musgo y ámbar gris",
+    "price": 25000,
+    "image": "https://images.unsplash.com/photo-1587401399477-9426f30a9167?q=80&w=1974&auto=format&fit=crop"
+  },
+  {
+    "id": "6",
+    "name": "AMBER OUD ROUGE UNISEX 100ML EDP",
+    "brand": "Al Haramain",
+    "category": "Árabe",
+    "notes": "Frutas rojas, especias, oud, ámbar, vainilla y maderas",
+    "price": 40000,
+    "image": "https://images.unsplash.com/photo-1594035910387-fea47794261f?q=80&w=1887&auto=format&fit=crop"
+  },
+  {
+    "id": "7",
+    "name": "CLUB DE NUIT INTENSE HOMBRE 105ML EDT",
+    "brand": "Armaf",
+    "category": "Árabe",
+    "notes": "Cítricos, amaderados y ahumados",
+    "price": 21000,
+    "image": "https://images.unsplash.com/photo-1628144883401-2e6f4a8618e4?q=80&w=1964&auto=format&fit=crop"
+  },
+  {
+    "id": "8",
+    "name": "CLUB DE NUIT UNTOLD MUJER 105ML EDP",
+    "brand": "Armaf",
+    "category": "Árabe",
+    "notes": "Florales, especiadas, dulce y ambarado",
+    "price": 29000,
+    "image": "https://images.unsplash.com/photo-1629198688000-71f23e745b6e?q=80&w=1780&auto=format&fit=crop"
+  },
+  {
+    "id": "9",
+    "name": "CLUB DE NUIT IMPERIALE UNISEX 105ML EDP",
+    "brand": "Armaf",
+    "category": "Árabe",
+    "notes": "Floral y afrutado, fondo ambarado y cremoso",
+    "price": 70000,
+    "image": "https://images.unsplash.com/photo-1588405748880-12d1d2a59f75?q=80&w=1887&auto=format&fit=crop"
+  },
+  {
+    "id": "10",
+    "name": "ODYSSEY MEGA HOMBRE 100ML EDP",
+    "brand": "Armaf",
+    "category": "Árabe",
+    "notes": "Amaderadas, especiados y cítricos",
+    "price": 26000,
+    "image": "https://images.unsplash.com/photo-1587401399477-9426f30a9167?q=80&w=1974&auto=format&fit=crop"
+  },
+  {
+    "id": "11",
+    "name": "DON UNISEX 100ML EDP",
+    "brand": "Bharara",
+    "category": "Nicho",
+    "notes": "Piña, bergamota, pimienta, clavo de olor, pera, cardamomo",
+    "price": 40000,
+    "image": "https://images.unsplash.com/photo-1594035910387-fea47794261f?q=80&w=1887&auto=format&fit=crop"
+  },
+  {
+    "id": "12",
+    "name": "NICHE UNISEX 100ML EDP",
+    "brand": "Bharara",
+    "category": "Nicho",
+    "notes": "Enebro, cítricos, chocolate, jazmín y Amberwood",
+    "price": 48000,
+    "image": "https://images.unsplash.com/photo-1628144883401-2e6f4a8618e4?q=80&w=1964&auto=format&fit=crop"
+  },
+  {
+    "id": "13",
+    "name": "KING UNISEX 100ML EDP",
+    "brand": "Bharara",
+    "category": "Nicho",
+    "notes": "Naranja, bergamota, limón, vainilla y ámbar",
+    "price": 46000,
+    "image": "https://images.unsplash.com/photo-1629198688000-71f23e745b6e?q=80&w=1780&auto=format&fit=crop"
+  },
+  {
+    "id": "14",
+    "name": "PHARAOH RAMESSES UNISEX 100ML EDP",
+    "brand": "Bharara",
+    "category": "Nicho",
+    "notes": "Ron, caramelo, tabaco, especias y vainilla",
+    "price": 60000,
+    "image": "https://images.unsplash.com/photo-1588405748880-12d1d2a59f75?q=80&w=1887&auto=format&fit=crop"
+  },
+  {
+    "id": "15",
+    "name": "LIQUID BRUN HOMBRE 100ML EDP",
+    "brand": "French Avenue",
+    "category": "Árabe",
+    "notes": "Vainilla, ámbar y madera",
+    "price": 28000,
+    "image": "https://images.unsplash.com/photo-1587401399477-9426f30a9167?q=80&w=1974&auto=format&fit=crop"
+  },
+  {
+    "id": "16",
+    "name": "ASAD BOURBON HOMBRE 100ML EDP",
+    "brand": "Lattafa",
+    "category": "Árabe",
+    "notes": "Bourbon, especias, madera, cuero y vainilla",
+    "price": 25000,
+    "image": "https://images.unsplash.com/photo-1594035910387-fea47794261f?q=80&w=1887&auto=format&fit=crop"
+  },
+  {
+    "id": "17",
+    "name": "KHAMRAH 100ML EDP",
+    "brand": "Lattafa",
+    "category": "Árabe",
+    "notes": "Canela, dátiles, praliné, café y vainilla",
+    "price": 23000,
+    "image": "https://images.unsplash.com/photo-1628144883401-2e6f4a8618e4?q=80&w=1964&auto=format&fit=crop"
+  },
+  {
+    "id": "18",
+    "name": "YARA 100ML EDP",
+    "brand": "Lattafa",
+    "category": "Árabe",
+    "notes": "Frutos rojos, coco, vainilla y caramelo",
+    "price": 25000,
+    "image": "https://images.unsplash.com/photo-1629198688000-71f23e745b6e?q=80&w=1780&auto=format&fit=crop"
+  },
+  {
+    "id": "19",
+    "name": "OUD FOR GLORY 100ML EDP",
+    "brand": "Lattafa",
+    "category": "Árabe",
+    "notes": "Oud, especias y maderas",
+    "price": 27000,
+    "image": "https://images.unsplash.com/photo-1588405748880-12d1d2a59f75?q=80&w=1887&auto=format&fit=crop"
+  },
+  {
+    "id": "20",
+    "name": "BAROQUE ROUGE 540 100ML EDP",
+    "brand": "Maison Alhambra",
+    "category": "Árabe",
+    "notes": "Azafrán, jazmín y cedro",
+    "price": 19000,
+    "image": "https://images.unsplash.com/photo-1587401399477-9426f30a9167?q=80&w=1974&auto=format&fit=crop"
+  },
+  {
+    "id": "21",
+    "name": "TABAC 100ML EDP",
+    "brand": "Maison Alhambra",
+    "category": "Árabe",
+    "notes": "Tabaco, miel, vainilla y especias",
+    "price": 26000,
+    "image": "https://images.unsplash.com/photo-1594035910387-fea47794261f?q=80&w=1887&auto=format&fit=crop"
+  },
+  {
+    "id": "22",
+    "name": "HAWAS ICE 100ML EDP",
+    "brand": "Rasasi",
+    "category": "Árabe",
+    "notes": "Cítricos frescos, especias picantes y ámbar",
+    "price": 32000,
+    "image": "https://images.unsplash.com/photo-1628144883401-2e6f4a8618e4?q=80&w=1964&auto=format&fit=crop"
+  },
+  {
+    "id": "23",
+    "name": "GIO PROFONDO 125ML EDT",
+    "brand": "Armani",
+    "category": "Diseñador",
+    "notes": "Acuática y aromática con mandarina y romero",
+    "price": 70000,
+    "image": "https://images.unsplash.com/photo-1588405748880-12d1d2a59f75?q=80&w=1887&auto=format&fit=crop"
+  },
+  {
+    "id": "24",
+    "name": "CODE DE ARMANI 75ML EDT",
+    "brand": "Armani",
+    "category": "Diseñador",
+    "notes": "Sofisticada con notas de cítricos y haba tonka",
+    "price": 63000,
+    "image": "https://images.unsplash.com/photo-1587401399477-9426f30a9167?q=80&w=1974&auto=format&fit=crop"
+  },
+  {
+    "id": "25",
+    "name": "STRONGER WITH YOU INTENSELY 100ML EDT",
+    "brand": "Armani",
+    "category": "Diseñador",
+    "notes": "Oud, pimienta rosa, vainilla y ámbar",
+    "price": 70000,
+    "image": "https://images.unsplash.com/photo-1594035910387-fea47794261f?q=80&w=1887&auto=format&fit=crop"
+  },
+  {
+    "id": "26",
+    "name": "THE MOST WANTED INTENSE 100ML EDP",
+    "brand": "Azzaro",
+    "category": "Diseñador",
+    "notes": "Adictiva con cardamomo, toffee y madera de ámbar",
+    "price": 56000,
+    "image": "https://images.unsplash.com/photo-1628144883401-2e6f4a8618e4?q=80&w=1964&auto=format&fit=crop"
+  },
+  {
+    "id": "27",
+    "name": "HERO 100ML EDP",
+    "brand": "Burberry",
+    "category": "Diseñador",
+    "notes": "Intensa y amaderada con agujas de pino, incienso y cedro",
+    "price": 65000,
+    "image": "https://images.unsplash.com/photo-1629198688000-71f23e745b6e?q=80&w=1780&auto=format&fit=crop"
+  },
+  {
+    "id": "28",
+    "name": "212 VIP MEN 100ML EDT",
+    "brand": "Carolina Herrera",
+    "category": "Diseñador",
+    "notes": "Nocturna con lima, caviar, pimienta y jengibre",
+    "price": 56000,
+    "image": "https://images.unsplash.com/photo-1588405748880-12d1d2a59f75?q=80&w=1887&auto=format&fit=crop"
+  },
+  {
+    "id": "29",
+    "name": "BAD BOY LE PARFUM",
+    "brand": "Carolina Herrera",
+    "category": "Diseñador",
+    "notes": "Audaz con notas de cannabis, pimienta y cuero",
+    "price": 46000,
+    "image": "https://images.unsplash.com/photo-1587401399477-9426f30a9167?q=80&w=1974&auto=format&fit=crop"
+  },
+  {
+    "id": "30",
+    "name": "SAUVAGE 100ML EDP",
+    "brand": "Dior",
+    "category": "Diseñador",
+    "notes": "Frescor jugoso con bergamota de Calabria y toques de vainilla",
+    "price": 70000,
+    "image": "https://images.unsplash.com/photo-1594035910387-fea47794261f?q=80&w=1887&auto=format&fit=crop"
+  },
+  {
+    "id": "31",
+    "name": "DIOR HOMME PARFUM 100ML",
+    "brand": "Dior",
+    "category": "Diseñador",
+    "notes": "La máxima expresión del lujo con iris, sándalo y cuero",
+    "price": 165000,
+    "image": "https://images.unsplash.com/photo-1628144883401-2e6f4a8618e4?q=80&w=1964&auto=format&fit=crop"
+  },
+  {
+    "id": "32",
+    "name": "THE ONE 100ML EDP",
+    "brand": "Dolce & Gabbana",
+    "category": "Diseñador",
+    "notes": "Elegante con pomelo, cilantro, jengibre y ámbar",
+    "price": 55000,
+    "image": "https://images.unsplash.com/photo-1629198688000-71f23e745b6e?q=80&w=1780&auto=format&fit=crop"
+  },
+  {
+    "id": "33",
+    "name": "PHANTOM 100ML EDT",
+    "brand": "Paco Rabanne",
+    "category": "Diseñador",
+    "notes": "Futurista con lavanda, limón y vainilla amaderada",
+    "price": 52000,
+    "image": "https://images.unsplash.com/photo-1588405748880-12d1d2a59f75?q=80&w=1887&auto=format&fit=crop"
+  },
+  {
+    "id": "34",
+    "name": "FAME 80ML EDP",
+    "brand": "Paco Rabanne",
+    "category": "Diseñador",
+    "notes": "Lujosa con mango, jazmín puro e incienso",
+    "price": 60000,
+    "image": "https://images.unsplash.com/photo-1587401399477-9426f30a9167?q=80&w=1974&auto=format&fit=crop"
+  },
+  {
+    "id": "35",
+    "name": "BORN IN ROMA 100ML EDP",
+    "brand": "Valentino",
+    "category": "Diseñador",
+    "notes": "Floral amaderada con grosella negra, jazmín y vainilla",
+    "price": 80000,
+    "image": "https://images.unsplash.com/photo-1594035910387-fea47794261f?q=80&w=1887&auto=format&fit=crop"
+  },
+  {
+    "id": "36",
+    "name": "EROS 100ML EDT",
+    "brand": "Versace",
+    "category": "Diseñador",
+    "notes": "Pasional con menta, manzana verde y haba tonka",
+    "price": 52000,
+    "image": "https://images.unsplash.com/photo-1628144883401-2e6f4a8618e4?q=80&w=1964&auto=format&fit=crop"
+  },
+  {
+    "id": "37",
+    "name": "CLOUD 100ML EDP",
+    "brand": "Ariana Grande",
+    "category": "Diseñador",
+    "notes": "Dulce y soñadora con lavanda, pera y crema de coco",
+    "price": 41000,
+    "image": "https://images.unsplash.com/photo-1629198688000-71f23e745b6e?q=80&w=1780&auto=format&fit=crop"
+  }
+]
