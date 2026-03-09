@@ -36,17 +36,21 @@ const ProductCard: React.FC<ProductCardProps> = ({ perfume }) => {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, margin: "-50px" }}
             transition={{ duration: 0.6, ease: "easeOut" }}
-            className="group relative border border-gray-100 bg-white p-4 transition-all hover:shadow-2xl"
+            className="group relative bg-white p-4 transition-all hover:shadow-2xl hover:-translate-y-1 duration-500 border border-gray-100/50"
         >
-            <div className="aspect-h-1 aspect-w-1 w-full overflow-hidden bg-gray-100 lg:aspect-none lg:h-80">
+            <div className="aspect-h-1 aspect-w-1 w-full overflow-hidden bg-gray-50 lg:aspect-none lg:h-80 relative">
                 <img
                     src={perfume.image}
                     alt={perfume.name}
-                    className="h-full w-full object-cover object-center transition-transform duration-700 group-hover:scale-105"
+                    className="h-full w-full object-cover object-center transition-all duration-700 group-hover:scale-110 group-hover:rotate-1"
                 />
+                {/* Overlay Premium en hover */}
+                <div className="absolute inset-0 bg-brand-black/0 group-hover:bg-brand-black/10 transition-colors duration-500 z-10 pointer-events-none"></div>
+                {/* Borde interior decorativo */}
+                <div className="absolute inset-2 border border-brand-white/0 group-hover:border-brand-white/50 transition-colors duration-500 z-20 pointer-events-none mix-blend-overlay"></div>
             </div>
-            <div className="mt-6 flex flex-col justify-between space-y-3">
-                <div className="text-center">
+            <div className="mt-8 flex flex-col justify-between space-y-4">
+                <div className="text-center relative">
                     <p className="text-sm font-medium tracking-widest text-brand-gold uppercase">{perfume.brand}</p>
                     <h3 className="text-xl font-serif text-brand-black mt-1">
                         {perfume.name}

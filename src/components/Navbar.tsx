@@ -6,9 +6,21 @@ const Navbar: React.FC = () => {
             <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
                 <div className="flex justify-between items-center h-20">
                     <div className="flex-shrink-0 flex items-center gap-2">
-                        <span className="text-2xl font-serif font-bold tracking-widest text-brand-black uppercase">
-                            Aurasscr
-                        </span>
+                        <img
+                            src="/logo.png"
+                            alt="AURA'S Logo"
+                            className="h-10 w-auto"
+                            onError={(e) => {
+                                (e.target as HTMLImageElement).style.display = 'none';
+                                const parent = (e.target as HTMLImageElement).parentElement;
+                                if (parent && parent.children.length === 1) {
+                                    const span = document.createElement('span');
+                                    span.className = "text-2xl font-serif font-medium tracking-[0.2em] text-brand-black uppercase";
+                                    span.innerText = "AURA'S";
+                                    parent.appendChild(span);
+                                }
+                            }}
+                        />
                     </div>
                     <div className="hidden sm:ml-6 sm:flex sm:space-x-8">
                         <a href="#" className="text-brand-black hover:text-brand-gold px-3 py-2 text-sm font-medium tracking-wide transition-colors">Inicio</a>
